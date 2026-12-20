@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*
+clients/
+client-data/
+reports/
+exports/
+*.csv
+*.xlsx
+node_modules/
